@@ -31,18 +31,17 @@ ai-ml-learning-lab/
 ├── visualisation/
 ├── data-preprocessing/
 ├── machine-learning/
-│   ├── supervised/
-│   ├── unsupervised/
-│   └── evaluation/
 ├── deep-learning/
 ├── datasets/
 ├── notebooks/
-└── mini-projects/
+├── mini-projects/
+├── requirements.txt
+└── STUDY_TRACKER.md
 ```
 
 ## Setup
 
-Use a dedicated Python environment. Install only the packages needed for the current stage. A starter dependency list is provided in `requirements.txt`; package versions may change over time, so pin versions when you need reproducible project environments.
+Use a dedicated Python environment. Install only the packages needed for the current stage. The starter dependency list is in `requirements.txt`; package versions may change, so pin versions when reproducibility is important.
 
 ```bash
 python -m venv .venv
@@ -62,6 +61,7 @@ jupyter notebook
 - Keep experiments reproducible with recorded random seeds and dataset sources.
 - Never commit private, personal, or licensed data without permission.
 - Explain results and limitations; do not claim a model is accurate without evaluation.
+- Update the study tracker only after implementing and understanding a topic.
 
 ## Related repositories
 - [Python Practice](https://github.com/sujithdesireddy/python-practice) — programming fundamentals.
