@@ -1,53 +1,68 @@
-# AI & ML Learning Lab
+# AI & ML Learning Lab 🤖
 
-My learning journey in Artificial Intelligence and Machine Learning, featuring experiments, projects, algorithms, and practical implementations.
+A structured workspace for studying Artificial Intelligence, Machine Learning, data analysis, and practical experiments. The material moves from data foundations to classical ML and introductory neural networks.
 
-This repository is a hands-on space for learning the foundations of AI and ML, implementing concepts, and documenting experiments as my understanding develops.
+This is a learning roadmap and starter lab. Topics are not marked complete until they have been studied, implemented, and reviewed.
 
-## Learning Roadmap
+## Learning path
 
-- [ ] Python tools for data work
-- [ ] NumPy and array operations
-- [ ] Pandas and data analysis
-- [ ] Data visualisation
-- [ ] Mathematics for machine learning
-- [ ] Data cleaning and preprocessing
-- [ ] Supervised learning
-- [ ] Unsupervised learning
-- [ ] Model evaluation and validation
-- [ ] Introductory neural networks and deep learning
-- [ ] Small end-to-end ML projects
+| Stage | Topic | Focus |
+|---|---|---|
+| 01 | Python for AI | NumPy, Pandas, notebooks, environments |
+| 02 | Mathematics | linear algebra, statistics, probability, derivatives |
+| 03 | NumPy | arrays, shapes, vectorisation |
+| 04 | Pandas | loading, cleaning, grouping, missing values |
+| 05 | Visualisation | Matplotlib, charts, exploratory analysis |
+| 06 | Data preparation | features, encoding, scaling, train/test split |
+| 07 | Supervised learning | regression, classification, baseline models |
+| 08 | Unsupervised learning | clustering, dimensionality reduction concepts |
+| 09 | Evaluation | metrics, cross-validation, overfitting, leakage |
+| 10 | Deep learning | neurons, layers, loss, optimisation |
+| 11 | Projects | reproducible end-to-end experiments |
 
-## Repository Structure
-
-The folders below are planned and will be introduced as relevant work is added.
+## Repository structure
 
 ```text
 ai-ml-learning-lab/
-├── python-for-ai/       # Python tools used in AI/ML
-├── numpy/               # Numerical computing practice
-├── pandas/              # Data handling and analysis
-├── visualisation/       # Charts and exploratory analysis
-├── machine-learning/    # ML algorithms and experiments
-├── deep-learning/       # Neural network fundamentals
-├── datasets/            # Small, permitted practice datasets
-├── notebooks/           # Exploratory experiments
-├── mini-projects/       # Practical AI/ML applications
-└── README.md
+├── python-for-ai/
+├── mathematics/
+├── numpy/
+├── pandas/
+├── visualisation/
+├── data-preprocessing/
+├── machine-learning/
+│   ├── supervised/
+│   ├── unsupervised/
+│   └── evaluation/
+├── deep-learning/
+├── datasets/
+├── notebooks/
+└── mini-projects/
 ```
 
-## Working Principles
+## Setup
 
-- Understand the concept before relying on a library.
-- Keep experiments reproducible and explain important steps.
-- Record dataset sources and avoid committing private or sensitive data.
-- Separate learning experiments from finished projects.
-- Include setup and usage instructions with each substantial project.
+Use a dedicated Python environment. Install only the packages needed for the current stage. A starter dependency list is provided in `requirements.txt`; package versions may change over time, so pin versions when you need reproducible project environments.
 
-## Progress
+```bash
+python -m venv .venv
+python -m pip install -r requirements.txt
+```
 
-This repository is a work in progress. Topics, experiments, and projects will be added as I study and implement them. The roadmap is a learning guide, not a claim that every topic has already been completed.
+For Jupyter:
+```bash
+python -m pip install jupyter
+jupyter notebook
+```
 
-## Connect
+## Working principles
+- Understand the mathematical idea before relying on an API.
+- Start with a simple baseline before complex models.
+- Split data before fitting preprocessing steps to avoid data leakage.
+- Keep experiments reproducible with recorded random seeds and dataset sources.
+- Never commit private, personal, or licensed data without permission.
+- Explain results and limitations; do not claim a model is accurate without evaluation.
 
-GitHub: [@sujithdesireddy](https://github.com/sujithdesireddy)
+## Related repositories
+- [Python Practice](https://github.com/sujithdesireddy/python-practice) — programming fundamentals.
+- [Python Development Lab](https://github.com/sujithdesireddy/python-development-lab) — practical engineering workflows.
